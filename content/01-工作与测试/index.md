@@ -8,3 +8,6 @@ title: 工作与测试
 - [[MCU-GPIO拉灌电流测试原理与实操|MCU GPIO 拉灌电流测试原理与实操]]
 - [[MCU-ADC参考电压测试原理与避坑指南|MCU ADC 参考电压测试原理与避坑指南]]
 - [[MCU-BOD欠压检测与迟滞测试方法论|MCU BOD 欠压检测与迟滞测试方法论]]
+- [[MCU-EEPROM与MTP数据保持可靠性测试方法论|MCU EEPROM 与 MTP 数据保持可靠性测试方法论]]
+- [[MCU内部HRC时钟的PWM分频测量与系统偏差排查|MCU 内部 HRC 时钟的 PWM 分频测量与系统偏差排查]]
+- [[MCU片内OPA差分PGA失调校准原理与实测避坑|MCU 片内 OPA 差分 PGA 失调校准原理与实测避坑]]
