@@ -38,6 +38,14 @@ export const defaultContentPageLayout: PageLayout = {
       ],
     }),
     Component.Explorer(),
+    Component.DesktopOnly(
+      Component.RecentNotes({
+        title: "最近更新",
+        limit: 5,
+        showTags: false,
+        filter: (f) => f.slug !== "index" && !f.slug?.endsWith("/index"),
+      }),
+    ),
   ],
   right: [
     Component.Graph(),
@@ -62,6 +70,14 @@ export const defaultListPageLayout: PageLayout = {
       ],
     }),
     Component.Explorer(),
+    Component.DesktopOnly(
+      Component.RecentNotes({
+        title: "最近更新",
+        limit: 5,
+        showTags: false,
+        filter: (f) => f.slug !== "index" && !f.slug?.endsWith("/index"),
+      }),
+    ),
   ],
   right: [],
 }

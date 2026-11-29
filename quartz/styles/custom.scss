@@ -1,3 +1,13 @@
 @use "./base.scss";
 
-// put your custom CSS here!
+// 暗色模式下优化白底示意图/公式插图的观感，避免刺眼纯白块
+:root[saved-theme="dark"] article img {
+  border-radius: 8px;
+  background-color: #f4f4f6;
+  padding: 6px;
+  filter: brightness(0.92) contrast(1.02);
+}
+
+article img {
+  border-radius: 6px;
+}

@@ -37,7 +37,7 @@ Type-C 插头 A/B 侧                     E-Marker 芯片
 完整通信逻辑：
 1. Source 检测 `Ra` 阻值，识别到带 E-Marker 的有源标识线缆；
 2. Source 通过非通信侧的 `VCONN1` 或 `VCONN2` 供电（标称通常为 `2.7~5.75 V`），芯片越过 UVLO 上升门限后启动；
-3. 芯片仅响应 **Hard Reset、Cable Reset 和 `SOP'` 报文**（对 Source 与 Sink 间的 `SOP` 及远端 `SOP''` 报文直接静默忽略，不回 `GoodCRC`）；
+3. 芯片仅响应 **Hard Reset、Cable Reset 和 `SOP'` 报文 **（对 Source 与 Sink 间的 `SOP` 及远端 `SOP''` 报文直接静默忽略，不回 `GoodCRC`）；
 4. 收到合法 `SOP'` 请求后先回 `GoodCRC`，再应答 Structured VDM 报文（`Discover Identity` 声明线长/载流/速率、`Discover SVIDs`、`Discover Modes`、`Manufacturer_Info` 等）。
 
 ---

@@ -8,7 +8,7 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "个人知识库",
+    pageTitle: "Roe 的数字花园",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,

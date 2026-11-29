@@ -1,22 +1,31 @@
 ---
 title: 首页
-description: 个人工程测试经验、思想方法论与持续学习记录
+description: Roe 的个人数字花园：嵌入式、芯片应用测试方法论、工程复盘与持续学习记录
 ---
 
-这里是我用来长期沉淀 **工作与测试经历、思想方法论以及个人学习记录** 的公开数字花园。
+你好，我是 **Roe**，一名嵌入式系统与芯片应用测试工程师。
 
-所有文章均以本地 Obsidian Markdown 为唯一源头，脱敏整理后同步发布。
+这里是我用来长期沉淀 **工作与测试方法论、工程思维复盘以及个人学习记录** 的公开数字花园。所有笔记以本地 Obsidian Markdown 为唯一数据源，脱敏整理后自动构建上线。
 
 ---
 
-## 核心板块
+## 核心知识板块
 
-- [[01-工作与测试/index|01-工作与测试]]：工程实践、测试方法论、故障排查思路与自动化工具心得
-- [[02-思想与方法/index|02-思想与方法]]：从具体项目中抽象出的思维模型、决策原则与复盘记录
-- [[03-学习记录/index|03-学习记录]]：技术拆解、工具研究、读书笔记与持续更新的知识卡片
+- **[[01-工作与测试/index|01-工作与测试（15 篇）]]**：MCU 故障排查手册、硅前 FPGA 原型验证（DUT/VIP）、LL 驱动双轨验证、GPIO/ADC/BOD/EEPROM/HRC/OPA 专项电参测试、USB PD 与 E-Marker 协议验证、实验室上位机架构。
+- **[[02-思想与方法/index|02-思想与方法]]**：项目执行自查、六维度整改复盘清单与嵌入式代码修改铁律。
+- **[[03-学习记录/index|03-学习记录]]**：模拟电子技术基础、AI Agent 办公自动化（Office/WPS MCP）与多设备 Token 监控看板等工具折腾记录。
+
+---
+
+## 开源项目（GitHub）
+
+- **[pyvisa-serial-autotest-template](https://github.com/RoeAcg/pyvisa-serial-autotest-template)**：带软限压/自动下电保护与 CRC16 帧状态机的 PyVISA + 串口自动化测试 Python 底座
+- **[workspace-change-scanner](https://github.com/RoeAcg/workspace-change-scanner)**：零依赖 Python 工作区文档与代码增量变更扫描工具（周报/复盘助手）
+- **[Video-Detection-System](https://github.com/RoeAcg/Video-Detection-System)**：基于深度学习与微服务架构的视频图像伪造检测平台
+- **[personal-site](https://github.com/RoeAcg/personal-site)**：本站源码（Quartz v4 + GitHub Actions 自动部署）
 
 ---
 
 > [!tip] 写作与发布原则
 > - **先发出来，再慢慢改**：允许半成品笔记上线，随认知升级不断迭代。
-> - **公私物理隔离**：本目录仅存放脱敏后的通用方法与个人总结，绝不放入未公开的公司数据、型号参数与私有源码。
+> - **公私物理隔离**：本公开库仅存放脱敏后的通用方法论与个人学习沉淀，绝不放入未公开的公司数据、具体型号参数与私有源码。
