@@ -1,6 +1,6 @@
 ---
 title: MCU BOD 欠压检测与迟滞测试方法论
-date: 2026-11-29
+date: 2026-08-13
 tags:
   - MCU
   - BOD

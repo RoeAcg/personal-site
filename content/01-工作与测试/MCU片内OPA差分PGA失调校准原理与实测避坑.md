@@ -1,6 +1,6 @@
 ---
 title: MCU 片内 OPA 差分 PGA 失调校准原理与实测避坑
-date: 2026-11-29
+date: 2026-08-31
 tags:
   - MCU
   - OPA

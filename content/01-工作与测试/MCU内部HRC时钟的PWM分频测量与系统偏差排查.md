@@ -1,6 +1,6 @@
 ---
 title: MCU 内部 HRC 时钟的 PWM 分频测量与系统偏差排查
-date: 2026-11-29
+date: 2026-08-12
 tags:
   - MCU
   - 时钟测试

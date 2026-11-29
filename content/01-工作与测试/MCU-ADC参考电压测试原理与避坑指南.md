@@ -1,6 +1,6 @@
 ---
 title: MCU ADC 参考电压测试原理与避坑指南
-date: 2026-11-29
+date: 2026-08-12
 tags:
   - MCU
   - ADC

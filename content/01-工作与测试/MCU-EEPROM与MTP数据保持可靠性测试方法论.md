@@ -1,6 +1,6 @@
 ---
 title: MCU EEPROM 与 MTP 数据保持可靠性测试方法论
-date: 2026-11-29
+date: 2026-08-12
 tags:
   - MCU
   - EEPROM

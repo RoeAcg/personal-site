@@ -1,6 +1,6 @@
 ---
 title: MCU 客诉分析方法论：电性基线、软损伤筛查与 Flash 字节级 Diff
-date: 2026-11-29
+date: 2026-09-21
 tags:
   - MCU
   - 客诉排查

@@ -1,6 +1,6 @@
 ---
 title: USB-C E-Marker 芯片测试与 BMC 眼图验证方法论
-date: 2026-11-29
+date: 2026-10-15
 tags:
   - USB-C
   - E-Marker

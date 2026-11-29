@@ -1,6 +1,6 @@
 ---
 title: 多设备 AI 编程 Token 消耗自建监控看板实战
-date: 2026-11-29
+date: 2026-11-28
 tags:
   - AI工具
   - Token监控

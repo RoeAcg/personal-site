@@ -1,6 +1,6 @@
 ---
 title: Windows 桌面端给 AI Agent 接入 Word / Excel / WPS MCP 实战与防踩坑
-date: 2026-11-29
+date: 2026-11-28
 tags:
   - AI-Agent
   - MCP

@@ -1,6 +1,6 @@
 ---
 title: USB PD Sink 芯片应用验证与时序、浪涌排查方法论
-date: 2026-11-29
+date: 2026-11-27
 tags:
   - USB-PD
   - 快充验证

@@ -1,6 +1,6 @@
 ---
 title: MCU 硅前 FPGA 原型验证（DUT 与 VIP 架构）实战方法论
-date: 2026-11-29
+date: 2026-11-18
 tags:
   - FPGA原型验证
   - 硅前验证
