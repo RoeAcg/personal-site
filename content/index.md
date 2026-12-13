@@ -13,12 +13,13 @@ description: Roe 的个人数字花园：嵌入式、芯片应用测试方法论
 
 - **[[01-工作与测试/index|01-工作与测试（15 篇）]]**：MCU 故障排查手册、硅前 FPGA 原型验证（DUT/VIP）、LL 驱动双轨验证、GPIO/ADC/BOD/EEPROM/HRC/OPA 专项电参测试、USB PD 与 E-Marker 协议验证、实验室上位机架构。
 - **[[02-思想与方法/index|02-思想与方法]]**：项目执行自查、六维度整改复盘清单与嵌入式代码修改铁律。
-- **[[03-学习记录/index|03-学习记录]]**：模拟电子技术基础、AI Agent 办公自动化（Office/WPS MCP）与多设备 Token 监控看板等工具折腾记录。
+- **[[03-学习记录/index|03-学习记录（5 篇）]]**：模拟电子技术基础、AI Agent 办公自动化（Office/WPS MCP）、多设备 Token 监控看板、个人轻量云多服务运维架构与 Windows USB HID / WPF 桌面工具实战。
 
 ---
 
 ## 开源项目（GitHub）
 
+- **[TE-C-EQ-Switcher](https://github.com/RoeAcg/TE-C-EQ-Switcher)**：Win11 原生毛玻璃悬浮插件，基于 C# WPF + USB HID 离线一键切换 WalkPlay 方案 USB-C 耳机 / 小尾巴 10 段硬件 PEQ 预设
 - **[pyvisa-serial-autotest-template](https://github.com/RoeAcg/pyvisa-serial-autotest-template)**：带软限压/自动下电保护与 CRC16 帧状态机的 PyVISA + 串口自动化测试 Python 底座
 - **[workspace-change-scanner](https://github.com/RoeAcg/workspace-change-scanner)**：零依赖 Python 工作区文档与代码增量变更扫描工具（周报/复盘助手）
 - **[Video-Detection-System](https://github.com/RoeAcg/Video-Detection-System)**：基于深度学习与微服务架构的视频图像伪造检测平台
