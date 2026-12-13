@@ -19,6 +19,7 @@ description: Roe 的个人数字花园：嵌入式、芯片应用测试方法论
 
 ## 开源项目（GitHub）
 
+- **[REDMI-Soundbar-2-Pro-EQ](https://github.com/RoeAcg/REDMI-Soundbar-2-Pro-EQ)**：REDMI 电脑音箱 2 Pro (OH31P) Win11 原生毛玻璃硬件控制台，零依赖单文件替代 Xiaomi C-HUB，解锁完整 10 段硬件 PEQ、3D 环绕、RGB 灯效与通道/提示音控制
 - **[TE-C-EQ-Switcher](https://github.com/RoeAcg/TE-C-EQ-Switcher)**：Win11 原生毛玻璃悬浮插件，基于 C# WPF + USB HID 离线一键切换 WalkPlay 方案 USB-C 耳机 / 小尾巴 10 段硬件 PEQ 预设
 - **[pyvisa-serial-autotest-template](https://github.com/RoeAcg/pyvisa-serial-autotest-template)**：带软限压/自动下电保护与 CRC16 帧状态机的 PyVISA + 串口自动化测试 Python 底座
 - **[workspace-change-scanner](https://github.com/RoeAcg/workspace-change-scanner)**：零依赖 Python 工作区文档与代码增量变更扫描工具（周报/复盘助手）
