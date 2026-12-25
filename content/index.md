@@ -11,7 +11,7 @@ description: Roe 的个人数字花园：嵌入式、芯片应用测试方法论
 
 ## 核心知识板块
 
-- **[[01-工作与测试/index|01-工作与测试（15 篇）]]**：MCU 故障排查手册、硅前 FPGA 原型验证（DUT/VIP）、LL 驱动双轨验证、GPIO/ADC/BOD/EEPROM/HRC/OPA 专项电参测试、USB PD 与 E-Marker 协议验证、实验室上位机架构。
+- **[[01-工作与测试/index|01-工作与测试（16 篇）]]**：MCU 故障排查手册、硅前 FPGA 原型验证（DUT/VIP）、LL 驱动双轨验证、GPIO/ADC/BOD/EEPROM/HRC/OPA/冷启动脉冲专项测试、USB PD 与 E-Marker 协议验证、实验室上位机与文档工程化。
 - **[[02-思想与方法/index|02-思想与方法]]**：项目执行自查、六维度整改复盘清单与嵌入式代码修改铁律。
 - **[[03-学习记录/index|03-学习记录（5 篇）]]**：模拟电子技术基础、AI Agent 办公自动化（Office/WPS MCP）、多设备 Token 监控看板、个人轻量云多服务运维架构与 Windows USB HID / WPF 桌面工具实战。
 

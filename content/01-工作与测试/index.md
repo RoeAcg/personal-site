@@ -18,6 +18,7 @@ title: 工作与测试
 - [[MCU-EEPROM与MTP数据保持可靠性测试方法论|MCU EEPROM 与 MTP 数据保持可靠性测试方法论]]
 - [[MCU内部HRC时钟的PWM分频测量与系统偏差排查|MCU 内部 HRC 时钟的 PWM 分频测量与系统偏差排查]]
 - [[MCU片内OPA差分PGA失调校准原理与实测避坑|MCU 片内 OPA 差分 PGA 失调校准原理与实测避坑]]
+- [[MCU片内OPA与LSE冷启动上电脉冲测量与硬件规避方法论|MCU 片内 OPA 与 LSE 冷启动上电脉冲测量与硬件规避方法论]]
 - [[MCU冷上电启动时长与模拟温压漂摸底方法论|MCU 冷上电启动时长与模拟温压漂摸底方法论]]
 
 ### USB Type-C、PD 快充与测试工程化

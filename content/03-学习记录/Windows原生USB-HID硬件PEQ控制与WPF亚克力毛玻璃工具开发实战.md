@@ -47,5 +47,34 @@ tags:
 
 ## 4. 项目与交付
 
-- 源码与 Release 仓库：[RoeAcg/TE-C-EQ-Switcher](https://github.com/RoeAcg/TE-C-EQ-Switcher)
+- 源码与 Release 仓库：[RoeAcg/TE-C-EQ-Switcher](https://github.com/RoeAcg/TE-C-EQ-Switcher) / [RoeAcg/REDMI-Soundbar-2-Pro-EQ](https://github.com/RoeAcg/REDMI-Soundbar-2-Pro-EQ)
 - 本地个人预设 `presets.json` 与编译产物 `*.exe` 通过 `.gitignore` 严格与源码隔离，二进制成品通过 GitHub Releases 附带 SHA256 校验值独立分发。
+
+---
+
+## 5. 二期演进：多设备统一中枢、Core Audio 切换与 USB STALL 根治
+
+在分别完成耳机和音箱两个独立小工具后，进一步将两套异构 USB-HID 协议收拢为统一的多设备插件化音频中枢（单文件仍仅 ~215 KB），过程中沉淀出四条高价值 Windows 底层工程经验：
+
+### 5.1 插件化双协议与 Q2.30 定点 0 LSB 回归校验
+- 通过 `IEqDeviceBackend` + `devices.json` 统一纳管两类截然不同的硬件协议：音箱后端坚守**零 Flash 写入安全红线**（含写前白名单/值域检查、严格 ACK 回显与新固件 FeatureReport 真实帧尾修正）；耳机后端实现 **96 kHz RBJ Biquad 浮点到 Q2.30 定点系数转换**，支持 RAM 实时拖拽 10 节点曲线试听、人工确认后再固化 Flash。
+- **内置 `--self-test` 自动化回归**：直接把官方抓包得到的 100 个 Q2.30 系数做成自测基线，验证算法计算结果 **最大误差 0 LSB**，连同帧解析边界、白名单、有序队列与 XAML 样式共 18 项回归一键跑完，防止桌面工具越改越碎。
+
+### 5.2 根治 `HidD_GetFeature` 后 0 ms 紧接 `SetOutputReport` 触发的 USB STALL
+- **故障现象**：接入音箱原生硬件音量控制时，每次调音高频报错，Win32 API `HidD_SetOutputReport` 返回 **`ERROR_GEN_FAILURE (31)`**。
+- **根因定位**：传输层在同一 HID 句柄上先发 `HidD_GetFeature` 读取当前音量，紧接着以 **0 ms 间隔**发出 `HidD_SetOutputReport` 写入新音量，直接撞上设备固件 USB 控制通道恢复期导致端点 **STALL**。
+- **根治方案**：
+  1. 记录最近一次 `HidD_GetFeature` 完成时间戳，发出 `HidD_SetOutputReport` 前强制保证 **≥ 65 ms 恢复窗口**；
+  2. 仅当报告未被设备接收且返回 `ERROR_GEN_FAILURE (31)` / `ERROR_BUSY (170)` 时等待 65 ms 做**单次安全补发**；
+  3. 为每台设备建立独立并发隔离闸（`IoGate` + `Interlocked` 断连世代 `Epoch` 防拔插误写）与有序音量串行队列（同向步进合并、静音边界保序、失败回读硬件纠偏），真机 6 轮零间隔背靠背测试实现 **6/6 一次通过**。
+
+### 5.3 Core Audio 三角色同步切换与零轮询进程感知
+- **三角色一步切干净**：调用 Windows Core Audio COM 接口 `IPolicyConfig` 同步串行切换 `Console` / `Multimedia` / `Communications` 三个默认播放角色，并补齐双设备物理路径隔离与外部切换防回弹，消除“音乐切了、语音还留在旧设备”的割裂。
+- **零轮询前台窗口监听**：用 Win32 `SetWinEventHook` 订阅 `EVENT_SYSTEM_FOREGROUND` 配合通配符规则，实现切换游戏/音乐/会议软件时自动切换对应 EQ 预设，后台常驻近乎零 CPU 占用。
+
+---
+
+## 相关阅读
+
+- [[多设备AI编程Token消耗自建监控看板实战|多设备 AI 编程 Token 消耗自建监控看板实战]]
+- [[实验室自动化测试上位机架构与技术文档工程化实践|实验室自动化测试上位机架构与技术文档工程化实践]]
